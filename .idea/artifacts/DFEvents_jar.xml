@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="DFEvents:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/DFEvents_jar</output-path>
+    <root id="archive" name="DFEvents.jar">
+      <element id="module-output" name="DFEvents" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/plugin.yml" />
+    </root>
+  </artifact>
+</component>

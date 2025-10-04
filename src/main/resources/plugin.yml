@@ -1,0 +1,7 @@
+name: DFEvents
+version: '1.0.0'
+main: uk.co.nikodem.dFEvents.DFEvents
+api-version: '1.21'
+commands:
+  chegg:
+    description: "Chegg-related commands"
